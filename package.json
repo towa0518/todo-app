@@ -45,5 +45,11 @@
   },
   "devDependencies": {
     "json-server": "^0.17.0"
+  },
+  "resolutions": {
+    "cross-spawn": "^7.0.6",
+    "proxy-addr": "^2.0.8",
+    "shell-quote": "^1.8.3",
+    "websocket-driver": "^0.7.4"
   }
 }
